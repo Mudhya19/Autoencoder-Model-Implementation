@@ -1,0 +1,17 @@
+# Python Virtual Environment
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Dataset & Models (Terpaksa dihide karena file model > 100MB dan ribuan gambar membuat Github Timeout HTTP 408)
+data/
+models/
+logs/
+
+# Hanya menyembunyikan file ini sesuai instruksi:
+docs/implementation_plan.md
