@@ -54,11 +54,5 @@ Berdasarkan pengujian, _bottleneck_ ideal untuk dataset beresolusi 128x128 ini b
 
 Memperkecil dimensi (`64`) menyebabkan model kehilangan struktur spasial esensial. Sementara itu, memperbesar dimensi (`512`) membuktikan adanya fenomena _diminishing returns_, di mana kualitas gambar rekonstruksi menjadi stagnan dan efisiensi kompresi memburuk.
 
-## 👤 Identitas
-- **Nama:** Muhammad Dhiauddin
-- **NIM:** 25917024
-- **Program Studi:** Informatika Program Magister / Kelas B (Sains Data - Profesional)
-- **Universitas:** Universitas Islam Indonesia
-
 ## 📄 Dataset
 Dataset sepenuhnya bersifat publik dan diperoleh dari Kaggle: [Brain Stroke CT Image Dataset](https://www.kaggle.com/datasets/afridirahman/brain-stroke-ct-image-dataset).
